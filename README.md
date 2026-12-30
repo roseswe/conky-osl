@@ -13,7 +13,7 @@ Conky is a lightweight system monitor originally based on `torsmo`. Beyond its r
 
 ## Highlights & Supported Environments
 
-`conky-osl.conf` was originally developed for **openSUSE** (Leap 15.x / 16.x, Tumbleweed, Slowroll) and **SLES** under GNOME and KDE, and runs reliably on **Debian**, **Ubuntu**, and **ZorinOS** as well. Written and maintained by Ralph Roth, ROSE SWE (<http://rose.rult.at/>), subject to his copyright.
+`conky-osl.conf` was originally developed for **openSUSE** (Leap 15.x / 16.x, Tumbleweed, Slowroll) and **SLES** under GNOME and KDE, and runs reliably on **Debian**, **Ubuntu**, and **ZorinOS** as well. Written and maintained by Ralph Roth, ROSE SWE (<http://rose-swe.bplaced.net/>), subject to his copyright.
 
 * **Dark-theme optimized:** High-contrast typography and graphs designed for dark wallpapers and GNOME extensions (such as *Dash to Panel*).
 * **Automatic host adaptation (`setup_conky.sh`):**
@@ -274,4 +274,4 @@ dpkg -l 'conky*' | grep ^ii
 * Conky Variables Reference: <http://conky.sourceforge.net/variables.html>
 * ArchWiki Conky Tips & Tricks: <https://wiki.archlinux.org/title/Conky/Tips_and_tricks>
 
-<!-- $Id: README.md,v 1.48 2026/12/29 10:52:00 ralph Exp $ -->
+<!-- $Id: README.md,v 1.49 2026/12/29 10:40:53 ralph Exp $ -->

@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# @(#) $Id: chg_lan.sh,v 1.7 2026/12/29 10:45:00 ralph Exp $
+# @(#) $Id: setup_conky.sh,v 1.2 2026/12/29 10:40:53 ralph Exp $
 # -------------------------------------------------------------------------
-# $Header: /home/cvs/src/unix/conky-osl/chg_lan.sh,v 1.7 2026/12/29 10:45:00 ralph Exp $
+# $Header: /home/cvs/src/unix/conky-osl/setup_conky.sh,v 1.2 2026/12/29 10:40:53 ralph Exp $
 # vim:ts=8:sw=4:sts=4
-# coding: utf-8 -*- http://rose.rult.at/ - (c) by Ralph Roth, ROSE SWE
+# coding: utf-8 -*- http://rose-swe.bplaced.net/ - (c) by Ralph Roth, ROSE SWE
 # -------------------------------------------------------------------------
 # Adapts conky-osl.conf to the local host:
 #   1. Active network interface (default route -> physical UP link -> fallback)
@@ -237,7 +237,7 @@ echo "$0: Installed ${GPU_HELPER} (detected DRM drivers: ${GPU_DRIVERS:-none})"
 
 if [[ " ${GPU_DRIVERS} " == *" i915 "* || " ${GPU_DRIVERS} " == *" xe "* ]]; then
     if ! command -v intel_gpu_top >/dev/null 2>&1; then
-        echo "$0: Note (Intel GPU): using sysfs frequency fallback. Install 'intel-gpu-tools' + cap_perfmon for exact 3D engine load."
+        echo "[!] $0: Note (Intel GPU): using sysfs frequency fallback. Install 'intel-gpu-tools' + cap_perfmon for exact 3D engine load."
     fi
 fi
 
